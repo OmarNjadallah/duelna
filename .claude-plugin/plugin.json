@@ -1,0 +1,10 @@
+{
+  "name": "venue-management",
+  "version": "1.0.0",
+  "description": "Run a sports venue with Duelna: set it up, add courts, hours and prices, and handle bookings, the front desk and money day by day.",
+  "author": { "name": "OmarNjadallah and contributors" },
+  "homepage": "https://github.com/OmarNjadallah/duelna",
+  "repository": "https://github.com/OmarNjadallah/duelna",
+  "license": "MIT",
+  "keywords": ["venue-management", "sports", "booking", "padel", "courts", "front-desk"]
+}

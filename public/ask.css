@@ -1,0 +1,16 @@
+/* The request to a venue that hasn't joined, and the drawing of its courts. */
+.ask [hidden] { display: none; }
+.ask-says output { overflow-wrap: anywhere; }
+.rq-two { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.rq h2 { font-size: 1.1rem; }
+.draft { margin: 0; display: grid; gap: 8px; }
+.draft svg { display: block; width: 100%; max-height: 150px; }
+.draft-l { fill: none; stroke: #fff; stroke-width: 1.2; opacity: .9; } .draft-l * { vector-effect: non-scaling-stroke; }
+.draft figcaption { display: grid; gap: 2px; font-size: .92rem; } .draft small { color: var(--soft); }
+.callbox .draft svg { max-height: 96px; }
+.ask > .row { margin-bottom: 12px; }
+.callbox .btn:disabled, .wide .btn:disabled { opacity: .5; cursor: default; }
+.callbox button.btn { font-size: .95rem; }
+.callpop .maplibregl-popup-content { max-height: calc(100dvh - 96px); overflow-y: auto; overscroll-behavior: contain; }
+@media (max-height: 640px) { .callbox .draft svg { max-height: 60px; } }
+.elsewhere { display: flex; gap: 8px; } .callbox .elsewhere .btn { flex: 0 0 44px; padding-inline: 0; justify-content: center; }

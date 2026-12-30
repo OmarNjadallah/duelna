@@ -1,0 +1,31 @@
+/** The words for a venue's place, logo, sports and links, English then Arabic like the rest in i18n.ts. */
+export const VENUE_WORDS: Record<string, string[]> = {
+  spot_l: ['Where is it?', 'أين يقع؟'], spot_here: ['Use where I am now', 'استخدم مكاني الآن'],
+  spot_move: ['Move the pin', 'نقل الدبوس'], spot_find: ['Find an area, or paste a Google Maps link', 'ابحث عن منطقة أو الصق رابط خرائط Google'], spot_find_eg: ['Area, street or place', 'المنطقة أو الشارع أو المكان'],
+  spot_two: ['Use two fingers to move the map', 'استخدم إصبعين لتحريك الخريطة'], spot_wheel: ['Hold Ctrl and scroll to zoom the map', 'اضغط Ctrl مع التمرير لتكبير الخريطة'],
+  spot_drag: ['Drag me or press the map', 'اسحبني أو اضغط على الخريطة'], spot_none: ['No pin yet. Drag the pin or press the map.', 'لا دبوس بعد. اسحب الدبوس أو اضغط على الخريطة.'],
+  spot_set: ['Pin set. Save below to keep it.', 'وُضع الدبوس. احفظ في الأسفل لتثبيته.'], spot_kept: ['Pin set. Customers find you here.', 'الدبوس في مكانه. هنا يجدك العملاء.'],
+  spot_near: ['This is {a}. Now drag the pin or press the exact place.', 'هذه {a}. الآن اسحب الدبوس أو اضغط على المكان بالضبط.'], spot_lost: ['We don\'t know this name. Try an area, or press the map.', 'لا نعرف هذا الاسم. جرّب اسم منطقة أو اضغط على الخريطة.'],
+  spot_out: ['Pin set, but this is outside our map. Check the place, then save below.', 'وُضع الدبوس لكنه خارج خريطتنا. تأكد من المكان ثم احفظ في الأسفل.'],
+  spot_wait: ['Loading the map…', 'جارٍ تحميل الخريطة…'], spot_slow: ['The streets did not load. Check your connection. You can still paste a Google Maps link above.', 'لم تُحمّل الشوارع. تأكد من اتصالك. ما زال بإمكانك لصق رابط خرائط Google في الأعلى.'],
+  spot_nogl: ['There is no map to show here. In Google Maps, press and hold on your venue, copy the two numbers and paste them above.', 'لا توجد خريطة لعرضها هنا. في خرائط Google اضغط مطولاً على ناديك وانسخ الرقمين والصقهما في الأعلى.'],
+  spot_keys: ['Map. Move it with the arrow keys and press Enter to put the pin in the middle.', 'خريطة. حرّكها بالأسهم واضغط Enter لوضع الدبوس في الوسط.'],
+  err_short: ['This short link hides the place. Open it, then copy the long address from the top of the browser.', 'هذا الرابط القصير لا يُظهر المكان. افتحه ثم انسخ العنوان الطويل من أعلى المتصفح.'],
+
+  sports_add: ['Other sports', 'رياضات أخرى'], o_add_need: ['Only the name and one sport are required.', 'المطلوب فقط الاسم ورياضة واحدة.'], sports_l: ['Sports', 'الرياضات'],
+  logo_pick: ['Add a logo', 'إضافة شعار'], logo_other: ['Change', 'تغيير'], logo_off: ['Remove', 'إزالة'], logo_l: ['Logo', 'الشعار'],
+  err_logo: ['This is not a picture we can use. Choose a PNG, JPG or WebP file.', 'لا يمكننا استخدام هذا الملف. اختر صورة PNG أو JPG أو WebP.'], err_logo_big: ['This picture is too large or too small. Choose one up to 2000 pixels wide and 300 KB.', 'هذه الصورة أكبر أو أصغر من اللازم. اختر صورة حتى 2000 بكسل و300 كيلوبايت.'],
+  h_logo: ['Logo changed', 'تغيّر الشعار'], h_logo_off: ['Logo removed', 'حُذف الشعار'], h_links: ['Links changed', 'تغيّرت الروابط'], f_sports: ['Sports', 'الرياضات'], ev_venue_links: ['Saved a link to their pages', 'حفظ رابطاً لصفحاته'],
+
+  link_instagram: ['Instagram', 'إنستغرام'], link_facebook: ['Facebook', 'فيسبوك'], link_tiktok: ['TikTok', 'تيك توك'], link_website: ['Website', 'الموقع الإلكتروني'], link_google: ['Google Maps', 'خرائط Google'],
+  ch_facebook: ['Facebook', 'فيسبوك'], ch_tiktok: ['TikTok', 'تيك توك'],
+  ln_add: ['Add', 'إضافة'], ln_show: ['Show it to customers', 'عرضها للعملاء'], ln_shown: ['Customers see it on your booking page.', 'يراها العملاء في صفحة الحجز.'], ln_open: ['Open', 'فتح'],
+  ln_name: ['Your name there, or a link', 'اسمك هناك أو رابط'], ln_address: ['Its address', 'العنوان'], ln_maps: ['Link to your place, from Share in Google Maps', 'رابط مكانك، من زر المشاركة في خرائط Google'],
+  ln_back: ['Put your booking link there', 'ضع رابط الحجز هناك'],
+  bl_fb1: ['Open your Facebook page and tap Edit.', 'افتح صفحتك على فيسبوك واضغط تعديل.'], bl_fb2: ['Find Links and add one.', 'ابحث عن الروابط وأضف رابطاً.'], bl_fb3: ['Paste this link and save.', 'الصق هذا الرابط واحفظ.'],
+  bl_tt1: ['Open your TikTok profile and tap Edit profile.', 'افتح حسابك على تيك توك واضغط تعديل الملف الشخصي.'], bl_tt2: ['Paste this link under Links. If you don\'t see Links, paste it in your bio.', 'الصق هذا الرابط تحت الروابط. إن لم تظهر، الصقه في النبذة.'], bl_tt3: ['Save.', 'احفظ.'],
+  ln_find: ['Find us on', 'تجدنا على'],
+  err_link: ['Check the link. It should look like https://yourvenue.com', 'تأكد من الرابط. يجب أن يشبه https://yourvenue.com'], err_link_instagram: ['Write your Instagram name, such as @yourvenue, or paste the link to your profile.', 'اكتب اسمك على إنستغرام مثل ‎@yourvenue أو الصق رابط حسابك.'],
+  err_link_facebook: ['Write your Facebook page name, or paste the link to your page.', 'اكتب اسم صفحتك على فيسبوك أو الصق رابطها.'], err_link_tiktok: ['Write your TikTok name, such as @yourvenue, or paste the link to your profile.', 'اكتب اسمك على تيك توك مثل ‎@yourvenue أو الصق رابط حسابك.'],
+  err_link_google: ['Paste the link you get from Share in Google Maps.', 'الصق الرابط الذي تحصل عليه من زر المشاركة في خرائط Google.'],
+}

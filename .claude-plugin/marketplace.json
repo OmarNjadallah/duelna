@@ -1,0 +1,8 @@
+{
+  "name": "duelna",
+  "description": "Venue management for sports clubs, with the open source platform Duelna.",
+  "owner": { "name": "OmarNjadallah" },
+  "plugins": [
+    { "name": "venue-management", "source": "./", "description": "Set up Duelna, set up a venue, and run its day: bookings, front desk, customers and money." }
+  ]
+}

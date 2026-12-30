@@ -1,0 +1,20 @@
+/** The words of the prices page and of the customers' booking page, English then Arabic like the rest in i18n.ts. */
+export const PRICE_WORDS: Record<string, string[]> = {
+  p_24h: ['Open 24 hours', 'مفتوح 24 ساعة'],
+  p_for_span: ['{a} to {b}', '{a} إلى {b}'], p_for_all: ['all venues', 'كل الأندية'],
+  p_rule: ['Everyone who already booked keeps their price.', 'من حجز من قبل يبقى سعره كما هو.'], p_rule_back: ['After that, your normal prices and hours are back by themselves. Everyone who already booked keeps their price.', 'بعدها تعود أسعارك وأوقاتك العادية تلقائياً. من حجز من قبل يبقى سعره كما هو.'],
+  p_every: ['Every {d}', 'كل {d}'], p_press1: ['Press a price to change it.', 'اضغط سعراً لتغييره.'], p_rule_week: ['Every {d}, until you change it. Everyone who already booked keeps their price.', 'كل {d} إلى أن تغيّره. من حجز من قبل يبقى سعره كما هو.'], p_saved_week: ['Saved for every {d}. Bookings already made keep their price.', 'تم الحفظ لكل {d}. الحجوزات السابقة تبقى بسعرها.'], eh_some: ['A price for only some hours', 'سعر لبعض الساعات فقط'],
+  p_press: ['Press a price or drag a time to change it.', 'اضغط سعراً أو اسحب وقتاً لتغييره.'], p_eve_from: ['Evening price from', 'سعر المساء من'], p_alike: ['Same for all courts', 'لكل الملاعب'], p_kept: ['Saved.', 'تم الحفظ.'], p_kept_day: ['Saved for that day only.', 'تم الحفظ لهذا اليوم فقط.'], p_kept_days: ['Saved for those days only.', 'تم الحفظ لهذه الأيام فقط.'], p_say_open: ['{c}: open {a} instead of {b}', '{c}: مفتوح {a} بدلاً من {b}'], p_say_eve: ['{c}: evening price from {a} instead of {b}', '{c}: سعر المساء من {a} بدلاً من {b}'], p_usual: ['usually {p}', 'عادةً {p}'], p_shut: ['Closed on these days', 'مغلق في هذه الأيام'], p_count: ['Changes: {n}', 'تغييرات: {n}'],
+  p_go: ['Show', 'عرض'], p_edit: ['Change', 'تغيير'],
+  p_high: ['higher than usual', 'أعلى من المعتاد'], p_high_now: ['higher than now', 'أعلى من السعر الحالي'],
+  p_now: ['Now', 'الآن'], p_from_today: ['From today', 'من اليوم'], p_from_tomorrow: ['From tomorrow', 'من الغد'], p_this: ['This {d}', 'يوم {d} القادم'], p_from_name: ['From this {d}', 'من يوم {d} القادم'], p_next_week: ['Next week', 'الأسبوع القادم'], p_this_month: ['Later this month', 'لاحقاً هذا الشهر'], p_in_month: ['In {m}', 'في {m}'], p_next_year: ['Next year', 'السنة القادمة'],
+  p_say: ['{c} costs', 'سعر {c}'], p_say_n: ['{c} cost', 'سعر {c}'], p_say_part: ['{p} {w} instead of {n}', '{p} {w} بدلاً من {n}'], p_say_same: ['{p} {w}, as usual', '{p} {w} كالمعتاد'], p_and: ['and ', 'و'], p_all_courts: ['All courts', 'كل الملاعب'],
+  p_say_up: ['{c} costs {p} more than usual{w}', 'سعر {c} أعلى من المعتاد بـ {p}{w}'], p_say_up_n: ['{c} cost {p} more than usual{w}', 'سعر {c} أعلى من المعتاد بـ {p}{w}'], p_say_down: ['{c} costs {p} less than usual{w}', 'سعر {c} أقل من المعتاد بـ {p}{w}'], p_say_down_n: ['{c} cost {p} less than usual{w}', 'سعر {c} أقل من المعتاد بـ {p}{w}'],
+  p_w_all: ['all day', 'طوال اليوم'], p_w_day: ['in the daytime', 'نهاراً'], p_w_evening: ['in the evening', 'مساءً'], p_w_from: ['from {t}', 'من الساعة {t}'],
+  
+  p_undo_n: ['Undo these {n}', 'تراجع عن هذه الـ{n}'],
+  bk_when: ['When do you want to play?', 'متى تريد أن تلعب؟'], bk_when_s: ['When', 'الموعد'], bk_day: ['Day', 'اليوم'], bk_long: ['How long', 'المدة'], bk_pick: ['Which court and time?', 'أي ملعب وأي وقت؟'], bk_pick_n: ['Time and court', 'الوقت والملعب'],
+  bk_you: ['Your name and number', 'اسمك ورقمك'], bk_check: ['Check and book', 'راجع واحجز'], bk_on: ['Continue', 'متابعة'], bk_pick_s: ['Press a time. If you want one court only, press it first.', 'اضغط وقتاً. وإن أردت ملعباً معيناً فاضغطه أولاً.'],
+  bk_late: ['{d}, after midnight', '{d}، بعد منتصف الليل'], bk_night_s: ['Tonight', 'الليلة'], bk_tonight: ['Tonight, {a} to {b}', 'الليلة، بين {a} و{b}'], bk_night: ['The night from {a} to {b}', 'الليلة بين {a} و{b}'], bk_at: ['{n}: {t} on {d}', '{n}: {t} يوم {d}'],
+  bk_eve: ['Looking for {t} at the start of {d}? That is {e} night.', 'تبحث عن {t} في بداية يوم {d}؟ هذا من سهرة {e}.'], bk_eve_go: ['Show it', 'عرضه'],
+}

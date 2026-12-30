@@ -1,0 +1,179 @@
+[
+ {
+  "id": "cedar-padel-club",
+  "name": "Cedar Padel Club (sample)",
+  "name_ar": "نادي الأرز للبادل (مثال)",
+  "type": "venue",
+  "sports": [
+   "padel"
+  ],
+  "area": "Khalda",
+  "address": null,
+  "lat": 31.992,
+  "lng": 35.838,
+  "phones": [
+   "+962700000101"
+  ],
+  "whatsapp": [
+   "+962700000101"
+  ],
+  "instagram": null,
+  "facebook": null,
+  "website": null,
+  "email": null,
+  "booking_url": null,
+  "courts": "4 padel",
+  "hours": "Daily 09:00-00:00",
+  "public_booking": "yes",
+  "sources": [],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "hilltop-five-a-side",
+  "name": "Hilltop Five-a-side (sample)",
+  "name_ar": "ملاعب التلة الخماسية (مثال)",
+  "type": "venue",
+  "sports": [
+   "football"
+  ],
+  "area": "Jubeiha",
+  "address": null,
+  "lat": 32.021,
+  "lng": 35.866,
+  "phones": [
+   "+962700000102"
+  ],
+  "whatsapp": [
+   "+962700000102"
+  ],
+  "instagram": null,
+  "facebook": null,
+  "website": null,
+  "email": null,
+  "booking_url": null,
+  "courts": "3 five-a-side",
+  "hours": "Daily 09:00-00:00",
+  "public_booking": "yes",
+  "sources": [],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "jasmine-tennis-club",
+  "name": "Jasmine Tennis Club (sample)",
+  "name_ar": "نادي الياسمين للتنس (مثال)",
+  "type": "venue",
+  "sports": [
+   "tennis",
+   "padel"
+  ],
+  "area": "Abdoun",
+  "address": null,
+  "lat": 31.944,
+  "lng": 35.879,
+  "phones": [
+   "+962700000103"
+  ],
+  "whatsapp": [
+   "+962700000103"
+  ],
+  "instagram": null,
+  "facebook": null,
+  "website": null,
+  "email": null,
+  "booking_url": null,
+  "courts": "5 tennis, 2 padel",
+  "hours": "Daily 09:00-00:00",
+  "public_booking": "members",
+  "sources": [],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "north-hall-sports",
+  "name": "North Hall Sports (sample)",
+  "name_ar": "صالة الشمال الرياضية (مثال)",
+  "type": "venue",
+  "sports": [
+   "basketball",
+   "volleyball"
+  ],
+  "area": "Abu Nseir",
+  "address": null,
+  "lat": 32.055,
+  "lng": 35.878,
+  "phones": [
+   "+962700000104"
+  ],
+  "whatsapp": [
+   "+962700000104"
+  ],
+  "instagram": null,
+  "facebook": null,
+  "website": null,
+  "email": null,
+  "booking_url": null,
+  "courts": "1 hall",
+  "hours": "Daily 09:00-00:00",
+  "public_booking": "likely",
+  "sources": [],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "olive-park-courts",
+  "name": "Olive Park Courts (sample)",
+  "name_ar": "ملاعب حديقة الزيتون (مثال)",
+  "type": "venue",
+  "sports": [
+   "football",
+   "padel"
+  ],
+  "area": "Marj Al Hamam",
+  "address": null,
+  "lat": 31.905,
+  "lng": 35.848,
+  "phones": [
+   "+962700000105"
+  ],
+  "whatsapp": [
+   "+962700000105"
+  ],
+  "instagram": null,
+  "facebook": null,
+  "website": null,
+  "email": null,
+  "booking_url": null,
+  "courts": "2 seven-a-side, 2 padel",
+  "hours": "Daily 09:00-00:00",
+  "public_booking": "yes",
+  "sources": [],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "sunset-pickleball",
+  "name": "Sunset Pickleball (sample)",
+  "name_ar": "نادي الغروب للبيكل بول (مثال)",
+  "type": "venue",
+  "sports": [
+   "pickleball"
+  ],
+  "area": "Dabouq",
+  "address": null,
+  "lat": 31.985,
+  "lng": 35.815,
+  "phones": [
+   "+962700000106"
+  ],
+  "whatsapp": [
+   "+962700000106"
+  ],
+  "instagram": null,
+  "facebook": null,
+  "website": null,
+  "email": null,
+  "booking_url": null,
+  "courts": "4 pickleball",
+  "hours": "Daily 09:00-00:00",
+  "public_booking": "yes",
+  "sources": [],
+  "checked": "2026-12-30"
+ }
+]

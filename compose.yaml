@@ -1,0 +1,47 @@
+# A whole site on one server: the app, its database, https and a backup every day. docs/hosting.md has the steps.
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      APP_ENV: production
+      BASE_URL: https://${DOMAIN:?Put your address into .env, such as DOMAIN=book.example.com}
+      DATABASE_URL: postgres://duelna:${POSTGRES_PASSWORD:?Put a password into .env}@db:5432/duelna
+      # Caddy below writes this header itself, so nobody can make up an address.
+      VISITOR_HEADER: x-visitor-address
+    depends_on:
+      db: { condition: service_healthy }
+  db:
+    image: postgres:17
+    restart: unless-stopped
+    environment: { POSTGRES_USER: duelna, POSTGRES_DB: duelna, POSTGRES_PASSWORD: "${POSTGRES_PASSWORD}" }
+    volumes: [database:/var/lib/postgresql/data]
+    healthcheck: { test: pg_isready -U duelna, interval: 3s, timeout: 3s, retries: 20 }
+  https:
+    image: caddy:2
+    restart: unless-stopped
+    command: ["caddy", "reverse-proxy", "--from", "${DOMAIN}", "--to", "app:3000", "--header-up", "X-Visitor-Address: {http.request.remote.host}"]
+    ports: ["80:80", "443:443", "443:443/udp"]
+    volumes: [certificates:/data]
+    depends_on: [app]
+  backup:
+    image: postgres:17
+    restart: unless-stopped
+    environment: { PGPASSWORD: "${POSTGRES_PASSWORD}" }
+    volumes: [./backups:/backups]
+    # The first after a minute, then one a day. None is ever taken away, so look at the folder now and then. Copy it to another place too: a lost server takes these with it.
+    command:
+      - bash
+      - -c
+      - |
+        sleep 60
+        while true; do
+          pg_dump -h db -U duelna -Fc -f "/backups/duelna-$$(date +%F-%H%M).dump" duelna || echo "Backup failed"
+          sleep 86400
+        done
+    depends_on:
+      db: { condition: service_healthy }
+volumes:
+  database:
+  certificates:

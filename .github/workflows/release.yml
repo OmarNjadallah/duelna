@@ -1,0 +1,16 @@
+name: Release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      # An attached file, because GitHub counts its downloads. It doesn't count those of its own source archives.
+      - run: git archive --format=zip --prefix=duelna/ -o duelna.zip HEAD
+      - run: gh release create "$GITHUB_REF_NAME" duelna.zip --title "Duelna $GITHUB_REF_NAME" --notes-file docs/release-notes.md
+        env:
+          GH_TOKEN: ${{ github.token }}

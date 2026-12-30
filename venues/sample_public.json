@@ -1,0 +1,105 @@
+{
+ "about": "Made-up public courts, to try open games with. README.md beside this file says what a real list may hold.",
+ "places": [
+  {
+   "id": "lantern-park",
+   "name": "Lantern Park (sample)",
+   "name_ar": "حديقة الفانوس (مثال)",
+   "area": "Marj Al Hamam",
+   "lat": 31.8995,
+   "lng": 35.8516,
+   "status": "shown",
+   "courts": [
+    {
+     "sport": "football",
+     "count": 2
+    },
+    {
+     "sport": "basketball",
+     "count": 1
+    },
+    {
+     "sport": "padel",
+     "count": 2
+    }
+   ],
+   "surface": null,
+   "lights": true,
+   "hours": {
+    "daily": "06:00-22:00",
+    "as_of": "2026-12-30",
+    "closed": null
+   },
+   "fee": {
+    "text": "free"
+   },
+   "how_to_play": "people_just_play",
+   "sources": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "almond-park",
+   "name": "Almond Park (sample)",
+   "name_ar": "حديقة اللوز (مثال)",
+   "area": "Shafa Badran",
+   "lat": 32.052,
+   "lng": 35.905,
+   "status": "shown",
+   "courts": [
+    {
+     "sport": "football",
+     "count": 1
+    },
+    {
+     "sport": "volleyball",
+     "count": 1
+    }
+   ],
+   "surface": null,
+   "lights": null,
+   "hours": {
+    "daily": "06:00-22:00",
+    "as_of": "2026-12-30",
+    "closed": null
+   },
+   "fee": {
+    "text": "free"
+   },
+   "how_to_play": "people_just_play",
+   "sources": [],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "willow-park",
+   "name": "Willow Park (sample)",
+   "name_ar": "حديقة الصفصاف (مثال)",
+   "area": "Dahiyat Al Hussein",
+   "lat": 31.975,
+   "lng": 35.905,
+   "status": "likely",
+   "courts": [
+    {
+     "sport": "basketball",
+     "count": 2
+    },
+    {
+     "sport": "tennis",
+     "count": 1
+    }
+   ],
+   "surface": null,
+   "lights": true,
+   "hours": {
+    "daily": "06:00-22:00",
+    "as_of": "2026-12-30",
+    "closed": null
+   },
+   "fee": {
+    "text": "free"
+   },
+   "how_to_play": "not_stated",
+   "sources": [],
+   "checked": "2026-12-30"
+  }
+ ]
+}

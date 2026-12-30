@@ -1,0 +1,63 @@
+{
+ "about": "Made-up courts of the made-up venues in sample_venues.json. What a real file may hold is in README.md beside it.",
+ "venues": [
+  {
+   "id": "cedar-padel-club",
+   "draft": "count",
+   "more": false,
+   "courts": [
+    {
+     "sport": "padel",
+     "count": 4,
+     "setting": "outdoor",
+     "sure": true
+    }
+   ]
+  },
+  {
+   "id": "hilltop-five-a-side",
+   "draft": "count",
+   "more": true,
+   "courts": [
+    {
+     "sport": "football",
+     "count": 3,
+     "setting": "outdoor",
+     "sure": true
+    }
+   ]
+  },
+  {
+   "id": "jasmine-tennis-club",
+   "draft": "count",
+   "more": false,
+   "courts": [
+    {
+     "sport": "tennis",
+     "count": 5,
+     "setting": "outdoor",
+     "sure": true
+    },
+    {
+     "sport": "padel",
+     "count": 2,
+     "setting": "outdoor",
+     "sure": true
+    }
+   ]
+  },
+  {
+   "id": "sunset-pickleball",
+   "draft": "count",
+   "more": false,
+   "courts": [
+    {
+     "sport": "pickleball",
+     "count": 4,
+     "setting": "indoor",
+     "sure": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+// The private test site on Cloudflare: one container that sleeps when nobody visits. docs/how-it-works.md "The test site on Cloudflare".
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  // Part of the web address: https://test-site.<your Cloudflare name>.workers.dev
+  "name": "test-site",
+  "main": "worker.ts",
+  "compatibility_date": "2026-12-16",
+  // A second address, only for the demo link that venues get (docs/how-it-works.md "The demo link for venues"). It needs a domain in the same Cloudflare account, and TRY_URL below with the same name.
+  // "routes": [{ "pattern": "demo.example.com", "custom_domain": true }],
+  "workers_dev": true,
+  "preview_urls": false,
+  "version_metadata": { "binding": "VERSION" },
+  // Put your own address in BASE_URL. HOSTED_IN is the country of the database, which is what the privacy page has to say.
+  "vars": { "APP_ENV": "test", "HOSTED_IN": "Germany", "BASE_URL": "https://test-site.example.workers.dev", "TRY": "1" },
+  // Typed into Cloudflare once, never here. CONTACT is the email address on the privacy page.
+  "secrets": { "required": ["DATABASE_URL", "CONTACT"] },
+  "durable_objects": { "bindings": [{ "name": "APP", "class_name": "App" }] },
+  "exports": { "App": { "type": "durable-object", "storage": "sqlite", "container": "test-site-app" } },
+  "containers": [{
+    "name": "test-site-app",
+    "class_name": "App",
+    "scheduling_policy": "durable_object",
+    "images": { "app": { "dockerfile": "../../Dockerfile", "build_context": "../.." } }
+  }],
+  "observability": { "enabled": true }
+}

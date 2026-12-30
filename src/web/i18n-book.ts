@@ -1,0 +1,17 @@
+/** The words for taking money and for the rows of bookings, English then Arabic like the rest in i18n.ts. */
+export const BOOK_WORDS: Record<string, string[]> = {
+  bl_copy_s: ['Copy link', 'نسخ الرابط'], bl_visit: ['Open the booking page', 'فتح صفحة الحجز'], bl_copied_n: ['Booking link of {v} copied.', 'تم نسخ رابط حجز {v}.'],
+  style_l: ['How your booking page looks', 'شكل صفحة الحجز'], style_s: ['Your customers see this when they open your link.', 'هذا ما يراه عملاؤك عند فتح رابطك.'], style_pro: ['Professional', 'احترافي'], style_night: ['Gamey', 'أجواء اللعب'], style_on: ['Your customers see this one', 'هذا ما يراه عملاؤك'], style_use: ['Press to use it', 'اضغط لاستخدامه'], style_try: ['See it with your courts', 'شاهده مع ملاعبك'], f_link_style: ['Look of the booking page', 'شكل صفحة الحجز'],
+  bk_with: ['Together with {c}', 'مع {c}'], bk_cancel_one: ['Cancel {c}', 'إلغاء {c}'],
+  rm_title: ['Remind customers', 'تذكير العملاء'],
+  rm_none: ['Nobody to remind now. Whoever plays today or tomorrow shows up here.', 'لا أحد لتذكيره الآن. من يلعب اليوم أو غداً يظهر هنا.'], rm_none_on: ['Nobody to remind now.', 'لا أحد لتذكيره الآن.'],
+  pp_of: ['of {p}', 'من {p}'], pp_btn: ['Split', 'تقسيم'], done_split: ['Split between {n}.', 'تم التقسيم على {n}.'], done_split0: ['Split removed.', 'تم إلغاء التقسيم.'],
+  tl_title: ['Payment', 'الدفع'], /** Arabic says "what is left" only after a part was paid. Before that it is the amount to collect. */ tl_due: ['due', 'للتحصيل'], tl_left: ['due', 'المتبقي'], tl_in: ['paid in full', 'مدفوع بالكامل'], tl_was: ['{p} paid, the price is {q} now', 'دُفع {p}، والسعر الآن {q}'], tl_back: ['to give back', 'يجب ردّه'], tl_of: ['{p} of {q} paid', 'دُفع {p} من {q}'],
+  tl_change: ['Change', 'تغيير'], tl_next: ['Next', 'التالي'],
+  tl_people: ['Split between how many?', 'على كم شخص نقسّم المبلغ؟'], tl_people_left: ['How many still have to pay?', 'كم شخصاً لم يدفع بعد؟'], tl_more: ['More people', 'أشخاص أكثر'],
+  tl_who: ['Who pays now?', 'من يدفع الآن؟'], tl_one: ['1 person', 'شخص واحد'], tl_two: ['2 people', 'شخصان'], tl_all: ['Full amount', 'المبلغ كاملاً'], tl_rest: ['Remaining balance', 'المبلغ المتبقي'], tl_other: ['Other amount', 'مبلغ آخر'], tl_ways: ['Other way', 'طريقة أخرى'], tl_how: ['Payment method. One press saves it.', 'طريقة الدفع. ضغطة واحدة للحفظ.'], tl_for: ['for {n} people', 'عن {n|person}'], tl_for2: ['for 2 people', 'عن شخصين'],
+  cd_title: ['Did the card terminal approve it?', 'هل وافق جهاز الدفع على العملية؟'], cd_text: ['Take the payment on the terminal first. Yes saves it here.', 'نفّذ الدفع بالبطاقة على الجهاز أولاً، ثم اضغط «نعم» لحفظ الدفعة هنا.'], cd_yes: ['Yes, approved', 'نعم، تمت الموافقة'], cd_no: ['No', 'لا'],
+  err_over: ['That is more than the balance due.', 'هذا أكثر من المبلغ المستحق.'],
+  bl_due: ['Payment to post', 'دفعة للترحيل'], bl_not: ['Unpaid', 'غير مدفوع'],
+  bl_find: ['Find an unpaid booking', 'ابحث عن حجز غير مدفوع'], bl_old: ['See Finance', 'كل الذمم المدينة'], bl_found: ['Found {n}: {p}', 'النتائج {n}: {p}'], bl_nobody: ['Nothing found. Try another name, number or court.', 'لا نتائج. جرّب اسماً أو رقماً أو ملعباً آخر.'], bl_all: ['Show all {n}', 'عرض الكل ({n})'], bl_less: ['Show fewer', 'عرض أقل'], bl_take: ['Collect', 'تحصيل'], bl_to_confirm: ['To confirm: {n}', 'بانتظار التأكيد: {n}'], bl_n: ['{n} bookings, {p}', 'حجوزات: {n}، {p}'], bl_n1: ['1 booking, {p}', 'حجز واحد، {p}'], bl_open: ['Post them', 'ترحيل'],
+}
