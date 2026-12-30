@@ -1,6 +1,6 @@
 # Duelna
 
-Venue management for sports clubs: padel, football, tennis, basketball and more. Customers book from one link, the front desk works from one screen, and the owner sees bookings, customers and money in one place. An owner can also run the venue through an AI assistant. English and Arabic, on a phone and a computer.
+Venue management for sports clubs: soccer (football), padel, tennis, basketball, pickleball and more. Customers book from one link, the front desk works from one screen, and the owner sees bookings, subscriptions, loyalty cards and money in one place. An owner can also run the venue through an AI assistant. English and Arabic, on a phone and a computer.
 
 ![The owner's bookings, and the page where customers book](docs/img/duelna.webp)
 
@@ -29,12 +29,22 @@ No git? [Download the zip](https://github.com/OmarNjadallah/duelna/releases/late
 
 ![The owner accepts a request, books a free hour and collects a payment](docs/img/manager.gif)
 
+**Soccer pitches, padel courts, or both in one venue:**
+
+![The booking page of a soccer venue with two pitches](docs/img/soccer.webp)
+
+**Subscriptions and loyalty cards:**
+
+![The owner sells a membership, then sets up the loyalty card](docs/img/members.gif)
+
 ## What it does
 
 - **Bookings:** a calendar for each court, dragging, weekly groups, waiting lists, split courts, blocked time.
 - **Booking link:** customers pick a court on a drawing of the venue. No account needed.
 - **Front desk:** take payments, split a bill, count the cash, each staff member with a PIN.
-- **Money:** prices by hour and season, deposits, expenses that repeat, packages, memberships, coaches, loyalty cards, a small shop.
+- **Money:** prices by hour and season, deposits, expenses that repeat, coaches, a small shop.
+- **Subscriptions:** a membership takes a percentage off every booking for some months, a package is a number of games or lessons paid at once. The venue sells them and sees who has one and when it ends. Nothing is charged again by itself.
+- **Loyalty cards:** every visit counts towards a free game. The venue picks which game is free, how long it is, and the card's colour.
 - **Customers:** who comes often, who didn't turn up, ready messages for WhatsApp.
 - **Assistants:** an MCP server with tools for owners, front desk staff and customers.
 - **Players:** open games on public courts, ranks, teams and tournaments. Less finished, and off by default.

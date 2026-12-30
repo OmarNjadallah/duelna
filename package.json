@@ -1,7 +1,7 @@
 {
   "name": "duelna",
   "version": "1.0.0",
-  "description": "Venue management for sports clubs: bookings, front desk, customers and money, run on the web or through an AI assistant.",
+  "description": "Venue management for sports clubs: bookings, front desk, subscriptions, loyalty cards and money, for soccer, padel, tennis and more, on the web or through an AI assistant.",
   "license": "MIT",
   "repository": "github:OmarNjadallah/duelna",
   "scripts": {

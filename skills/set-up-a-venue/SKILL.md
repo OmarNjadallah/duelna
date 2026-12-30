@@ -1,6 +1,6 @@
 ---
 name: set-up-a-venue
-description: Set up a sports venue in Duelna, with courts, hours, prices, booking rules, staff and the booking link. Use when an owner wants to add their club, add or split courts, plan prices, or start taking bookings online.
+description: Set up a sports venue (soccer, padel, tennis, basketball and more) in Duelna, with courts, hours, prices, booking rules, staff and the booking link. Use when an owner wants to add their club, add or split courts, plan prices, or start taking bookings online.
 ---
 
 # Set up a venue
