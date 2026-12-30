@@ -1,6 +1,6 @@
 ---
 name: set-up-a-venue
-description: Set up a sports venue (soccer, padel, tennis, basketball and more) in Duelna, with courts, hours, prices, booking rules, staff and the booking link. Use when an owner wants to add their club, add or split courts, plan prices, or start taking bookings online.
+description: Set up a sports venue (soccer, padel, tennis, basketball and more) in Duelna, with courts, hours, prices, booking rules, staff, subscriptions, loyalty cards and the booking link. Use when an owner wants to add their club, add or split courts, plan prices, sell memberships or packages, start a loyalty card, or take bookings online.
 ---
 
 # Set up a venue
@@ -38,6 +38,18 @@ Many changes wait for the owner's yes on Duelna's own page. Give them the link, 
 
 Open the booking link on a phone as a customer, book an hour, see it in the calendar, and cancel it. Only then send the link to anybody.
 
+## Subscriptions and the loyalty card
+
+Both are on the venue's Customers page, in "Packages and memberships" (`/manage/<venue>/customers?packs=1`). There are no assistant tools for them yet: help the owner choose, then they press.
+
+- **A membership** takes a percentage off every court booking for some months. Good for people who already come every week.
+- **A package** is a number of games of one length, or of lessons, paid at once. Good for filling the calendar ahead.
+- **The loyalty card** makes the 5th, 8th, 10th or 12th game free, up to the length they choose. The free game waits three months.
+
+Start with one of them, not all three. Before the owner sets it up, work out together what it costs: a package of 10 at 20% off gives two games away, a free 10th game is about 10% off for whoever fills the card. Compare it with what stays empty anyway.
+
+Say this before they rely on it: the venue takes the money itself, nothing is charged again when a month ends, and the card is a web page. It is not in Apple or Google Wallet. If the venue has to send tax invoices, ask an accountant whether a package is invoiced at the sale or for each game.
+
 ## Later, one at a time
 
-Front desk staff and their PINs, weekly groups, reminders, deposits, packages and memberships, coaches. Suggest the one that solves a problem they named.
+Front desk staff and their PINs, weekly groups, reminders, deposits, coaches. Suggest the one that solves a problem they named.

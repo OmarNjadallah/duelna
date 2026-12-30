@@ -34,6 +34,7 @@ Standard Arabic that is understood from the Gulf to North Africa. In reports, us
 | Out of service | خارج الخدمة | |
 | Indoor, outdoor | داخلي، خارجي | |
 | Package, membership | باقة، عضوية | |
+| Loyalty card, free game | بطاقة الولاء، مباراة مجانية | |
 | Coach, lesson | مدرب، حصة تدريبية | |
 | PIN, SMS code | الرقم السري، رمز التحقق | الرمز for both |
 | AI assistant | المساعد الذكي | المساعدات, which is aid |

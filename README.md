@@ -68,12 +68,24 @@ Before real customers, read "What is proven" below, and look at the page `/priva
 
 ## With Claude
 
-The repository is also a Claude Code plugin with four skills: setting up Duelna, setting up a venue, running a venue's day, and the trade's words in English and Arabic.
+The repository is also a Claude Code plugin with seven skills:
+
+| Skill | Say, for example |
+| --- | --- |
+| [set-up-duelna](skills/set-up-duelna/SKILL.md) | "Set up Duelna for my club" |
+| [set-up-a-venue](skills/set-up-a-venue/SKILL.md) | "Add my club with two soccer pitches", "Start a membership" |
+| [run-a-venue-day](skills/run-a-venue-day/SKILL.md) | "How is my venue doing today?" |
+| [venue-words](skills/venue-words/SKILL.md) | "Write this for my customers in Arabic" |
+| [improve-setup](skills/improve-setup/SKILL.md) | "Set up improve-ui" (once, before the next two) |
+| [improve-ui](skills/improve-ui/SKILL.md) | "Improve the UI" |
+| [improve-code](skills/improve-code/SKILL.md) | "Find a real fault and repair it" |
+
+Install all seven in Claude Code:
 
     claude plugin marketplace add OmarNjadallah/duelna
     claude plugin install venue-management@duelna
 
-Then say "set up Duelna for my club" or "how is my venue doing today?".
+Or open this folder in Claude Code: they are there already. The three `improve` skills work on any web app, and also live [on their own](https://github.com/OmarNjadallah/guides).
 
 To let an assistant run a venue, connect it to `https://<your address>/mcp/venue`. In Claude Code:
 

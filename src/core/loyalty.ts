@@ -54,7 +54,8 @@ async function settle(db: Db, id: number) {
     const rule = c && await ruleOf(q, c.venue_id)
     if (!c || !rule) return
     for (let goal = c.goal; ; goal = rule.goal) {
-      const last = await q.one<{ ends: Date; id: number }>(`select x.ends, x.id from loyalty_cards k cross join lateral (select upper(b.during) ends, b.id ${GAMES}) x where k.id=$1 order by 1, 2 offset $2 limit 1`, [id, goal - 2])
+      // The end as text: a Date keeps milliseconds only, and the last game would then count again on the next card.
+      const last = await q.one<{ ends: string; id: number }>(`select x.ends::text ends, x.id from loyalty_cards k cross join lateral (select upper(b.during) ends, b.id ${GAMES}) x where k.id=$1 order by x.ends, x.id offset $2 limit 1`, [id, goal - 2])
       if (!last) return
       const T = today(c.tz)
       const pass = (await q.one<{ id: number }>(`insert into passes (venue_id, kind, name, customer_name, phone, price_minor, games, minutes, starts_on, ends_on, gift) values ($1,'package','Free game',$2,$3,0,1,$4,$5,$6,true) returning id`, [c.venue_id, c.customer_name, c.phone, rule.minutes, T, endOf(T, FREE_MONTHS)]))!.id

@@ -1,6 +1,6 @@
 ---
 name: run-a-venue-day
-description: Run the day of a sports venue on Duelna through its assistant tools. Use for a morning look, answering booking requests, reminders, payments and the cash count, empty hours, weekly groups, or a review of the week.
+description: Run the day of a sports venue on Duelna through its assistant tools. Use for a morning look, answering booking requests, reminders, payments and the cash count, empty hours, weekly groups, memberships, packages and loyalty cards, or a review of the week.
 ---
 
 # Run a venue's day
@@ -35,6 +35,16 @@ Finish with one thing worth doing today.
 - A payment: `venue_update_booking`, one call for each person and way of paying. Several bookings of one person: `venue_collect`.
 - Didn't come: mark it as no-show only when somebody at the venue says so.
 
+## Members, packages and loyalty cards
+
+There are no tools for these yet, so say where to press. All of it is under Customers, "Packages and memberships".
+
+- Selling one: "Sell", the customer's name and number, and how they paid. That is income of today and part of the cash count.
+- Somebody with a package books: the payment window offers "Use the package". A member gets the member price there. The phone number says whose it is, so check it with the person at the counter.
+- A booking that is called off gives the game back by itself.
+- A wrong sale can be undone for 12 hours while no game was used. Later it is ended, with a refund proposed. Refunds wait for the owner.
+- The loyalty card counts played games by itself. A free game is offered like a package.
+
 ## Closing
 
 `venue_day` again: past games that nobody marked, and money that is still open. Then `venue_cash`, ask what is in the drawer, and write it down with `venue_count_cash`. If it doesn't match, look through the day's cash payments before you blame anybody.
@@ -44,6 +54,7 @@ Finish with one thing worth doing today.
 - `venue_empty_hours` shows what stays empty. Suggest one change, such as a lower price on two quiet afternoons (`venue_set_hour_price`), with an end date and how you will know that it worked.
 - `venue_prepare_offer` writes to customers who might come. The owner sends it.
 - `venue_regulars` shows groups whose time runs out, who owe a month, or who stopped coming.
+- Look at who has a package or membership that ends soon. Suggest the two or three people to talk to, and what they used.
 - `venue_history` shows who changed what, yours included.
 
 ## If you run on a schedule
