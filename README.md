@@ -44,7 +44,7 @@ No git? [Download the zip](https://github.com/OmarNjadallah/duelna/releases/late
 - **Front desk:** take payments, split a bill, count the cash, each staff member with a PIN.
 - **Money:** prices by hour and season, deposits, expenses that repeat, coaches, a small shop.
 - **Subscriptions:** a membership takes a percentage off every booking for some months, a package is a number of games or lessons paid at once. The venue sells them and sees who has one and when it ends. Nothing is charged again by itself.
-- **Loyalty cards:** every visit counts towards a free game. The venue picks which game is free, how long it is, and the card's colour.
+- **Loyalty cards:** every game played counts towards a free one. The venue picks which game is free, how long it is, and the card's colour.
 - **Customers:** who comes often, who didn't turn up, ready messages for WhatsApp.
 - **Assistants:** an MCP server with tools for owners, front desk staff and customers.
 - **Players:** open games on public courts, ranks, teams and tournaments. Less finished, and off by default.
