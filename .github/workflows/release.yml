@@ -11,6 +11,9 @@ jobs:
       - uses: actions/checkout@v7
       # An attached file, because GitHub counts its downloads. It doesn't count those of its own source archives.
       - run: git archive --format=zip --prefix=duelna/ -o duelna.zip HEAD
-      - run: gh release create "$GITHUB_REF_NAME" duelna.zip --title "Duelna $GITHUB_REF_NAME" --notes-file docs/release-notes.md
+      # A release made on GitHub's page has its tag and is there already. Then only the file is missing.
+      - run: |
+          gh release view "$GITHUB_REF_NAME" || gh release create "$GITHUB_REF_NAME" --title "Duelna $GITHUB_REF_NAME" --notes-file docs/release-notes.md
+          gh release upload "$GITHUB_REF_NAME" duelna.zip --clobber
         env:
           GH_TOKEN: ${{ github.token }}
