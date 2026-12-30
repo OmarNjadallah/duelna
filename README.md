@@ -97,7 +97,7 @@ This is the question we would most like to learn about.
 
 **What isn't.** Nothing in here decides by itself. An assistant acts when its owner asks it, or when you run one on a schedule. It can't open a door, switch on lights, take a card payment, count a drawer or answer the phone. Nobody has let one run a venue for a week.
 
-If you try it, tell us in the [discussions](https://github.com/OmarNjadallah/duelna/discussions): what you let it do alone, what it got wrong, and what you took back. Leave out customers' names and numbers. An assistant that lacks a tool can say so with `report_missing_feature`, and you read that at `/admin/feedback`.
+If you try it, tell us in an [issue](https://github.com/OmarNjadallah/duelna/issues): what you let it do alone, what it got wrong, and what you took back. Leave out customers' names and numbers. An assistant that lacks a tool can say so with `report_missing_feature`, and you read that at `/admin/feedback`.
 
 ## Change it
 
