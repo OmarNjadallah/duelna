@@ -68,19 +68,19 @@ Before real customers, read "What is proven" below, and look at the page `/priva
 
 ## With Claude
 
-The repository is also a Claude Code plugin with four skills:
+The folder [plugin](plugin) is a Claude Code plugin with four skills:
 
 | Skill | Say, for example |
 | --- | --- |
-| [set-up-duelna](skills/set-up-duelna/SKILL.md) | "Set up Duelna for my club" |
-| [set-up-a-venue](skills/set-up-a-venue/SKILL.md) | "Add my club with two soccer pitches", "Start a membership" |
-| [run-a-venue-day](skills/run-a-venue-day/SKILL.md) | "How is my venue doing today?" |
-| [venue-words](skills/venue-words/SKILL.md) | "Write this for my customers in Arabic" |
+| [set-up-duelna](plugin/skills/set-up-duelna/SKILL.md) | "Set up Duelna for my club" |
+| [set-up-a-venue](plugin/skills/set-up-a-venue/SKILL.md) | "Add my club with two soccer pitches", "Start a membership" |
+| [run-a-venue-day](plugin/skills/run-a-venue-day/SKILL.md) | "How is my venue doing today?" |
+| [venue-words](plugin/skills/venue-words/SKILL.md) | "Write this for my customers in Arabic" |
 
 Install them in Claude Code:
 
     claude plugin marketplace add OmarNjadallah/duelna
-    claude plugin install venue-management@duelna
+    claude plugin install duelna-venue-management@duelna
 
 Or open this folder in Claude Code: they are there already. Skills for improving any app in small rounds are in [guides](https://github.com/OmarNjadallah/guides).
 

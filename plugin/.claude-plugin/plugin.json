@@ -1,0 +1,25 @@
+{
+  "name": "duelna-venue-management",
+  "displayName": "Duelna Venue Management",
+  "version": "1.1.0",
+  "description": "Run a sports venue (soccer, padel, tennis, basketball and more) with Duelna: set it up, add courts, hours and prices, and handle bookings, the front desk, subscriptions and money day by day.",
+  "author": {
+    "name": "OmarNjadallah and contributors"
+  },
+  "homepage": "https://github.com/OmarNjadallah/duelna",
+  "repository": "https://github.com/OmarNjadallah/duelna",
+  "license": "MIT",
+  "keywords": [
+    "venue-management",
+    "sports",
+    "booking",
+    "soccer",
+    "football",
+    "padel",
+    "tennis",
+    "memberships",
+    "loyalty-cards",
+    "courts",
+    "front-desk"
+  ]
+}
