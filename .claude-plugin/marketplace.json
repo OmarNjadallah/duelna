@@ -1,8 +1,17 @@
 {
   "name": "duelna",
   "description": "Venue management for soccer, padel, tennis and other sports clubs, with the open source platform Duelna.",
-  "owner": { "name": "OmarNjadallah" },
+  "owner": {
+    "name": "OmarNjadallah"
+  },
   "plugins": [
-    { "name": "duelna-venue-management", "source": "./plugin", "description": "Set up Duelna, set up a venue, and run its day: bookings, front desk, subscriptions and money." }
-  ]
+    {
+      "name": "duelna-venue-management",
+      "source": "./plugin",
+      "description": "Set up Duelna, set up a venue, and run its day: bookings, front desk, subscriptions and money."
+    }
+  ],
+  "renames": {
+    "venue-management": "duelna-venue-management"
+  }
 }
